@@ -177,7 +177,7 @@ This project is licensed under the **ISC License**.
 **Ezequiel Saucedo**
 
 - Portfolio: [View my portfolio](https://ezequiel.bytesyncs.com)
-- LinkedIn: [Ezequiel Saucedo](www.linkedin.com/in/ezequiel-saucedo-bytesyncs)
+- LinkedIn: [Ezequiel Saucedo](https://www.linkedin.com/in/ezequiel-saucedo-bytesyncs)
 - GitHub: [@ingEze](https://github.com/ingEze)
 
 ---
